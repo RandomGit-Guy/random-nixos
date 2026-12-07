@@ -4,9 +4,10 @@
   imports = [
     ../../modules/home-manager/pkgs.nix
 
-    ../../modules/home-manager/git.nix
+    ../../modules/home-manager/programs/git.nix
   ];
   pkgs.enable = true;
+
   git.enable = true;
 
   home = {

@@ -15,6 +15,8 @@
     ../../modules/nixos/display.nix
     ../../modules/nixos/pkgs.nix
     ../../modules/nixos/font.nix
+
+    ../../modules/nixos/programs/bash.nix
   ];
   misc.enable = true;
   boot.enable = true;
@@ -26,4 +28,6 @@
   display.enable = true;
   pkgs.enable = true;
   font.enable = true;
+
+  bash.enable = true;
 }
