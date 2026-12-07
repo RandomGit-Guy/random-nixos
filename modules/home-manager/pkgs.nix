@@ -1,0 +1,24 @@
+{ config, lib, pkgs, ... }:
+
+{
+  options.pkgs.enable =
+    lib.mkEnableOption "home-pkgs";
+
+  config = lib.mkIf config.pkgs.enable {
+    home.packages = with pkgs; [
+      wget
+      alsa-utils
+      stow
+      tree-sitter
+      nodejs
+      gcc
+      unzip
+
+      librewolf
+      discord
+      neovim
+      btop
+      starship
+    ];
+  };
+}
