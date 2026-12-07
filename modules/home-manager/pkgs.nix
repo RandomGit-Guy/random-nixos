@@ -19,6 +19,8 @@
       neovim
       btop
       starship
+      lazygit
+      keepassxc
     ];
   };
 }
