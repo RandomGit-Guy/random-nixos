@@ -2,22 +2,19 @@
 
 {
   imports = [
-    ../../modules/home-manager/pkgs.nix
-
-    ../../modules/home-manager/programs/git.nix
-    ../../modules/home-manager/programs/abcde.nix
+    ../../modules/home-manager/common.nix
   ];
 
   # pkgs.nix
   pkgs.enable = true;
+
+  # cd.nix
+  cd.enable = true;
  
   # programs/
 
   ## git.nix
   git.enable = true;
-
-  ## abcde.nix
-  abcde.enable = true;
 
   home = {
     stateVersion = "26.11";

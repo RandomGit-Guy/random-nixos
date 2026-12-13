@@ -1,10 +1,10 @@
 { lib, config, pkgs, ... }:
 
 {
-  options.abcde.enable =
-    lib.mkEnableOption "abcde";
+  options.cd.enable =
+    lib.mkEnableOption "cd";
 
-  config = lib.mkIf config.abcde.enable {
+  config = lib.mkIf config.cd.enable {
     home.packages = with pkgs; [ 
       abcde
       flac
