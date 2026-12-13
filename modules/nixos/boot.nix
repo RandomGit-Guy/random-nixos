@@ -18,7 +18,7 @@
 	  device = "/dev/sda";
 	};
       };
-    });
+    })
 
     (lib.mkIf config.boot-systemd.enable {
       boot = {
@@ -28,6 +28,6 @@
           efi.canTouchEfiVariables = true;
         };
       };
-    });
+    })
   ];
 }
