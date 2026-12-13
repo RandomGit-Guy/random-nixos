@@ -13,6 +13,11 @@
         "nrbd" = "sudo nixos-rebuild boot --flake ~/random-nixos#default";
         "nrbud" = "sudo nixos-rebuild boot --upgrade --flake ~/random-nixos#default";
 
+        "nrsl" = "sudo nixos-rebuild switch --flake ~/random-nixos#default";
+        "nrsul" = "sudo nixos-rebuild switch --upgrade --flake ~/random-nixos#default";
+        "nrbl" = "sudo nixos-rebuild boot --flake ~/random-nixos#default";
+        "nrbul" = "sudo nixos-rebuild boot --upgrade --flake ~/random-nixos#default";
+
         "rd" = "cd /home/randomguy/random-dotfiles";
         "rda" = "cd /home/randomguy/random-dotfiles/assets";
         "rdn" = "cd /home/randomguy/random-dotfiles/nvim/.config/nvim";
