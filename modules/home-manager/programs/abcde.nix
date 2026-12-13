@@ -5,6 +5,9 @@
     lib.mkEnableOption "abcde";
 
   config = lib.mkIf config.abcde.enable {
-    home.packages = [ pkgs.abcde ];
+    home.packages = with pkgs; [ 
+      abcde
+      flac
+    ];
   };
 }
