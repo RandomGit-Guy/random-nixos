@@ -13,6 +13,7 @@
       nodejs
       gcc
       unzip
+      lazygit
 
       librewolf
       libreoffice
