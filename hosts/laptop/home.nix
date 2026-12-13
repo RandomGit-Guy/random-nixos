@@ -5,10 +5,19 @@
     ../../modules/home-manager/pkgs.nix
 
     ../../modules/home-manager/programs/git.nix
+    ../../modules/home-manager/programs/abcde.nix
   ];
-  pkgs.enable = true;
 
+  # pkgs.nix
+  pkgs.enable = true;
+ 
+  # programs/
+
+  ## git.nix
   git.enable = true;
+
+  ## abcde.nix
+  abcde.enable = true;
 
   home = {
     stateVersion = "26.11";
