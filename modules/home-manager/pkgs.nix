@@ -15,12 +15,16 @@
       unzip
 
       librewolf
+      libreoffice
       discord
       neovim
       btop
       starship
       lazygit
       keepassxc
+      mgba
+      obsidian
+      chromium
     ];
   };
 }

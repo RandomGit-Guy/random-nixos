@@ -2,11 +2,11 @@
 
 { 
   options = {
-    boot.enable =
-      lib.mkEnableOption "boot";
+    boot-systemd.enable =
+      lib.mkEnableOption "boot-systemd";
   };
 
-  config = lib.mkIf config.boot.enable {
+  config = lib.mkIf config.boot-systemd.enable {
     boot = {
       kernelPackages = pkgs.linuxPackages_latest;
       loader = {

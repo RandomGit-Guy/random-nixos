@@ -6,7 +6,8 @@
     inputs.home-manager.nixosModules.default
 
     ../../modules/nixos/misc.nix
-    ../../modules/nixos/boot.nix
+    ../../modules/nixos/boot-grub.nix
+    ../../modules/nixos/boot-systemd.nix
     ../../modules/nixos/network.nix
     ../../modules/nixos/locale.nix
     ../../modules/nixos/user.nix
@@ -19,7 +20,8 @@
     ../../modules/nixos/programs/bash.nix
   ];
   misc.enable = true;
-  boot.enable = true;
+  boot-grub.enable = false;
+  boot-systemd.enable = true;
   network.enable = true;
   locale.enable = true;
   user.enable = true;

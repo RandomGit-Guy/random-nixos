@@ -30,6 +30,7 @@
         "rn" = "cd /home/randomguy/random-nixos";
         "rnh" = "cd /home/randomguy/random-nixos/hosts";
         "rnhd" = "cd /home/randomguy/random-nixos/hosts/default";
+        "rnhl" = "cd /home/randomguy/random-nixos/hosts/laptop";
         "rnm" = "cd /home/randomguy/random-nixos/modules";
         "rnmn" = "cd /home/randomguy/random-nixos/modules/nixos";
         "rnmnp" = "cd /home/randomguy/random-nixos/modules/nixos/programs";
