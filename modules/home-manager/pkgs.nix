@@ -14,6 +14,7 @@
       gcc
       unzip
       lazygit
+      fastfetch
 
       librewolf
       libreoffice
