@@ -8,6 +8,7 @@
     home.packages = with pkgs; [
       wget
       alsa-utils
+      exfatprogs
       stow
       tree-sitter
       nodejs
