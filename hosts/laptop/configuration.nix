@@ -12,7 +12,7 @@
   misc.enable = true;
 
   # boot.nix
-  boot-grub.enable = grub;
+  boot-grub.enable = true;
   boot-systemd.enable = false;
 
   # network.nix
