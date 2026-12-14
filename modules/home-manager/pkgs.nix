@@ -26,7 +26,7 @@
       keepassxc
       mgba
       obsidian
-      chromium
+      gpodder
     ];
   };
 }
