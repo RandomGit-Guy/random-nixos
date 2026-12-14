@@ -41,6 +41,8 @@
         "rnmnp" = "cd /home/randomguy/random-nixos/modules/nixos/programs";
         "rnmh" = "cd /home/randomguy/random-nixos/modules/home-manager";
         "rnmhp" = "cd /home/randomguy/random-nixos/modules/home-manager/programs";
+
+        "ff" = "fastfetch";
       };
     };
   };
