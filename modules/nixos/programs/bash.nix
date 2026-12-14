@@ -43,6 +43,7 @@
         "rnmhp" = "cd /home/randomguy/random-nixos/modules/home-manager/programs";
 
         "ff" = "fastfetch";
+        "lg" = "lazygit";
       };
     };
   };
