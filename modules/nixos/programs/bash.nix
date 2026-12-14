@@ -10,10 +10,10 @@
       shellAliases = {
         "nrsd" = "sudo nixos-rebuild switch --flake ~/random-nixos#default";
         "nrbd" = "sudo nixos-rebuild boot --flake ~/random-nixos#default";
-        "nfu" = "nix flake update";
 
         "nrsl" = "sudo nixos-rebuild switch --flake ~/random-nixos#laptop";
         "nrbl" = "sudo nixos-rebuild boot --flake ~/random-nixos#laptop";
+
         "nfu" = "nix flake update";
 
         "rd" = "cd /home/randomguy/random-dotfiles";
