@@ -10,24 +10,25 @@
   };
 
   config = lib.mkMerge [
-    (lib.mkIf config.boot-grub.enable {
-      boot = {
-        kernelPackages = pkgs.linuxPackages_latest;
-        loader.grub = {
-	  enable = true;
-	  device = "/dev/sda";
-	};
-      };
-    })
+    boot = {
+      kernelPackages = pkgs.linuxPackages_latest;
 
-    (lib.mkIf config.boot-systemd.enable {
-      boot = {
-        kernelPackages = pkgs.linuxPackages_latest;
+      (lib.mkIf config.boot-grub.enable
+      {
+        loader.grub = {
+          enable = true;
+          device = "/dev/disk/by-label/nixos";
+        };
+      })
+
+      (lib.mkIf config.boot-systemd.enable
+      {
         loader = {
           systemd-boot.enable = true;
           efi.canTouchEfiVariables = true;
         };
-      };
-    })
+      })
+
+    };
   ];
 }
