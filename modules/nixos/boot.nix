@@ -2,33 +2,27 @@
 
 {
   options = {
-    boot-grub.enable =
+    boot-grub.enable = 
       lib.mkEnableOption "boot-grub";
-
-    boot-systemd.enable =
+    boot-systemd.enable = 
       lib.mkEnableOption "boot-systemd";
   };
 
   config = lib.mkMerge [
-    boot = {
-      kernelPackages = pkgs.linuxPackages_latest;
+    {
+      boot.kernelPackages = pkgs.linuxPackages_latest;
 
-      (lib.mkIf config.boot-grub.enable
-      {
-        loader.grub = {
-          enable = true;
-          device = "/dev/disk/by-label/nixos";
-        };
-      })
+      boot.loader.grub.enable = config.boot-grub.enable;
+      boot.loader.systemd-boot.enable = config.boot-systemd.enable;
+    }
 
-      (lib.mkIf config.boot-systemd.enable
-      {
-        loader = {
-          systemd-boot.enable = true;
-          efi.canTouchEfiVariables = true;
-        };
-      })
+    (lib.mkIf config.boot-grub.enable {
+      boot.loader.grub.device = "/dev/sda";
+    })
 
-    };
+    (lib.mkIf config.boot-systemd.enable {
+      boot.loader.efi.canTouchEfiVariables = true;
+    })
   ];
 }
+

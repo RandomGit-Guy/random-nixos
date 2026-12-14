@@ -9,14 +9,12 @@
       enable = true;
       shellAliases = {
         "nrsd" = "sudo nixos-rebuild switch --flake ~/random-nixos#default";
-        "nrsud" = "sudo nixos-rebuild switch --upgrade --flake ~/random-nixos#default";
         "nrbd" = "sudo nixos-rebuild boot --flake ~/random-nixos#default";
-        "nrbud" = "sudo nixos-rebuild boot --upgrade --flake ~/random-nixos#default";
+        "nfu" = "nix flake update";
 
-        "nrsl" = "sudo nixos-rebuild switch --flake ~/random-nixos#default";
-        "nrsul" = "sudo nixos-rebuild switch --upgrade --flake ~/random-nixos#default";
-        "nrbl" = "sudo nixos-rebuild boot --flake ~/random-nixos#default";
-        "nrbul" = "sudo nixos-rebuild boot --upgrade --flake ~/random-nixos#default";
+        "nrsl" = "sudo nixos-rebuild switch --flake ~/random-nixos#laptop";
+        "nrbl" = "sudo nixos-rebuild boot --flake ~/random-nixos#laptop";
+        "nfu" = "nix flake update";
 
         "rd" = "cd /home/randomguy/random-dotfiles";
         "rda" = "cd /home/randomguy/random-dotfiles/assets";
