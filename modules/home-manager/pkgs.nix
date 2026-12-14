@@ -28,6 +28,7 @@
       mgba
       obsidian
       gpodder
+      localsend
     ];
   };
 }
