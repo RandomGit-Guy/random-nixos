@@ -1,4 +1,4 @@
-{ lib, config, ... }:
+{ lib, config, pkgs, ... }:
 
 {
   options = {
@@ -13,6 +13,18 @@
     (lib.mkIf config.display-gnome.enable {
       services.displayManager.gdm.enable = true;
       services.desktopManager.gnome.enable = true;
+
+      environment.gnome.excludePackages = with pkgs; [
+        epiphany
+        gnome-maps
+        gnome-weather
+        snapshot
+        gnome-contacts
+        gnome-tour
+        gnome-system-monitor
+        gnome-connections
+        gnome-text-editor
+      ];
     })
 
     (lib.mkIf config.display-xfce.enable {

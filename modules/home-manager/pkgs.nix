@@ -25,7 +25,6 @@
       lazygit
       keepassxc
       mgba
-      obsidian
       gpodder
       localsend
       vscodium
