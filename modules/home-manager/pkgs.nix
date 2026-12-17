@@ -20,7 +20,6 @@
       librewolf
       libreoffice
       discord
-      neovim
       btop
       starship
       lazygit
@@ -29,6 +28,7 @@
       obsidian
       gpodder
       localsend
+      vscodium
     ];
   };
 }
