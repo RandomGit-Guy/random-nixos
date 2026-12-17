@@ -24,6 +24,7 @@
         gnome-system-monitor
         gnome-connections
         gnome-text-editor
+        seahorse
       ];
     })
 
