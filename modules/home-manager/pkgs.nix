@@ -28,7 +28,7 @@
       gpodder
       localsend
       vscodium
-      dolphin
+      kdePackages.dolphin
     ];
   };
 }
