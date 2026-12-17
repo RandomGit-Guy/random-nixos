@@ -25,6 +25,7 @@
         gnome-connections
         gnome-text-editor
         seahorse
+        nautilus
       ];
     })
 

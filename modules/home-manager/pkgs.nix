@@ -28,6 +28,7 @@
       gpodder
       localsend
       vscodium
+      dolphin
     ];
   };
 }
