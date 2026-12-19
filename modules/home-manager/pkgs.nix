@@ -29,6 +29,7 @@
       localsend
       vscodium
       easytag
+      gnome-extension-manager
     ];
   };
 }
