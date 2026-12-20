@@ -30,6 +30,7 @@
       vscodium
       easytag
       gnome-extension-manager
+      cisco-packet-tracer_9
     ];
   };
 }
