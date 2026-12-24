@@ -8,6 +8,11 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    disko = {
+      url = "github:nix-community/disko/latest";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   
   outputs = { self, nixpkgs, ... }@inputs: {
@@ -18,6 +23,7 @@
         modules = [
           ./hosts/default/configuration.nix
           inputs.home-manager.nixosModules.default
+          ./hosts/default/disko.nix
 
           {
             home-manager.useGlobalPkgs = true;
@@ -32,6 +38,7 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./hosts/laptop/configuration.nix
+          ./hosts/laptop/disko.nix
           inputs.home-manager.nixosModules.default
 
           {
