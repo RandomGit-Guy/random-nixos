@@ -16,21 +16,18 @@
 
         "nfu" = "nix flake update";
 
-        "rd" = "cd /home/randomguy/random-dotfiles";
-        "rda" = "cd /home/randomguy/random-dotfiles/assets";
-        "rdn" = "cd /home/randomguy/random-dotfiles/nvim/.config/nvim";
-        "rdh" = "cd /home/randomguy/random-dotfiles/hypr/.config/hypr";
-        "rdf" = "cd /home/randomguy/random-dotfiles/fastfetch/.config/fastfetch";
-        "rdk" = "cd /home/randomguy/random-dotfiles/kitty/.config/kitty";
-        "rdr" = "cd /home/randomguy/random-dotfiles/rofi/.config/rofi";
-        "rdw" = "cd /home/randomguy/random-dotfiles/waybar/.config/waybar";
-        "rdq" = "cd /home/randomguy/random-dotfiles/quickshell/.config/quickshell";
-        "rdbw" = "cd /home/randomguy/random-dotfiles/bspwm/.config/bspwm";
-        "rds" = "cd /home/randomguy/random-dotfiles/sxhkd/.config/sxhkd";
-        "rdx" = "cd /home/randomguy/random-dotfiles/xinitrc";
-        "rdb" = "cd /home/randomguy/random-dotfiles/bash";
+        "rd" = "cd /home/randomguy/random-nixos/dotfiles";
+        "rdn" = "cd /home/randomguy/random-nixos/dotfiles/nvim/.config/nvim";
+        "rdh" = "cd /home/randomguy/random-nixos/dotfiles/hypr/.config/hypr";
+        "rdf" = "cd /home/randomguy/random-nixos/dotfiles/fastfetch/.config/fastfetch";
+        "rdk" = "cd /home/randomguy/random-nixos/dotfiles/kitty/.config/kitty";
+        "rdr" = "cd /home/randomguy/random-nixos/dotfiles/rofi/.config/rofi";
+        "rdw" = "cd /home/randomguy/random-nixos/dotfiles/waybar/.config/waybar";
+        "rdx" = "cd /home/randomguy/random-nixos/dotfiles/xinitrc";
+        "rdb" = "cd /home/randomguy/random-nixos/dotfiles/bash";
 
         "rn" = "cd /home/randomguy/random-nixos";
+        "rna" = "cd /home/randomguy/random-nixos/assets";
         "rnh" = "cd /home/randomguy/random-nixos/hosts";
         "rnhd" = "cd /home/randomguy/random-nixos/hosts/default";
         "rnhl" = "cd /home/randomguy/random-nixos/hosts/laptop";
