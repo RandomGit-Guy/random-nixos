@@ -26,3 +26,8 @@ PS1='[\u@\h \W]\$ '
 
 # Created by `pipx` on 2026-11-15 10:55:25
 export PATH="$PATH:/home/randomguy/.local/bin"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/randomguy/.lmstudio/bin"
+# End of LM Studio CLI section
+

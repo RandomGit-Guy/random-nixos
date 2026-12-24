@@ -16,7 +16,7 @@
       unzip
       lazygit
       fastfetch
-      ollama
+      lmstudio
 
       librewolf
       libreoffice
