@@ -82,4 +82,13 @@ else
 	printf "Stow Übersprungen.\n---\n\n"
 fi
 
+# Autostart Applications
+read -r -p "Stow Autostart Applications? (j/N) > " input_autostart
+if [[ "$input_autostart" == "j" ]]; then
+	stow -t "$HOME" autostart
+	printf "Stow Abgeschlossen!\n---\n\n"
+else
+	printf "Stow Übersprungen.\n---\n\n"
+fi
+
 printf "Alles abgeschlossen"
