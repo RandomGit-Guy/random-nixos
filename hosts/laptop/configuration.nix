@@ -4,7 +4,7 @@
   imports = [
     ./hardware-configuration.nix
     inputs.home-manager.nixosModules.default
-    
+
     ../../modules/nixos/common.nix
   ];
 
@@ -23,7 +23,7 @@
 
   # user.nix
   user.enable = true;
-  
+
   # keyboard.nix
   keyboard.enable = true;
 

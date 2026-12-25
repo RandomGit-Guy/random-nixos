@@ -8,15 +8,11 @@
 
   config = lib.mkIf config.pkgs.enable {
     environment.systemPackages = with pkgs; [
-      wget
-      alsa-utils
-      stow
-      git
-      btop
-
-      librewolf
-      neovim
-      starship
+      nodejs
+      clang
+      clang-tools
+      nil
+      nixfmt
     ];
   };
 }

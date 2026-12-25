@@ -17,10 +17,10 @@
     }
 
     (lib.mkIf config.boot-grub.enable {
-      boot.loader.grub.device = "/dev/sda";
+      boot.loader.grub.device = "/dev/sda"; # besser: /dev/disk/by-id/...
     })
 
-    (lib.mkIf config.boot-systemd.enable {
+   (lib.mkIf config.boot-systemd.enable {
       boot.loader.efi.canTouchEfiVariables = true;
     })
   ];

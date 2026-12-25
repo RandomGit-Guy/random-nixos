@@ -11,13 +11,9 @@
       exfatprogs
       stow
       tree-sitter
-      nodejs
-      clang
-      clang-tools
       unzip
       lazygit
       fastfetch
-      lmstudio
 
       librewolf
       libreoffice
@@ -33,6 +29,7 @@
       easytag
       gnome-extension-manager
       easyeffects
+      lmstudio
     ];
   };
 }

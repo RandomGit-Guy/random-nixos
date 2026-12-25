@@ -10,7 +10,7 @@
 
   # cd.nix
   cd.enable = false;
- 
+
   # programs/
 
   ## git.nix
