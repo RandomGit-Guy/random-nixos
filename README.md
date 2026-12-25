@@ -2,7 +2,7 @@
 
 Random NixOS ist mein komplettes NixOS-Setup. Ich kombiniere alles, was ich im Alltag nutze in dieses Repository. Falls ihnen meine NixOS Konfiguration und alles weitere meines Setups interessieren, können sie sich gerne in diesem Repository umschauen.
 
-> [!IMPORTANT] = Wichtiger Hinweis!
+> [!IMPORTANT]
 > Ich nutze dieses Repository in erster Linie um eine Installation meines Setups auf ein anderes Gerät leichter umsetzen zu können. Daher ist auch der Großteil der Kommentare, README Datein und Commit-Nachrichten kurz gefasst und hauptsächlich in Deutsch gechrieben. Dieses Repository dient dafür, mir und ihnen (bestenfalls) zu helfen. :)
 
 
