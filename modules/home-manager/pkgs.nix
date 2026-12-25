@@ -13,6 +13,7 @@
       tree-sitter
       nodejs
       clang
+      clang-tools
       unzip
       lazygit
       fastfetch
