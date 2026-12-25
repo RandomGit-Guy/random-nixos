@@ -23,7 +23,6 @@
         modules = [
           ./hosts/default/configuration.nix
           inputs.home-manager.nixosModules.default
-          ./hosts/default/disko.nix
 
           {
             home-manager.useGlobalPkgs = true;
@@ -38,7 +37,6 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./hosts/laptop/configuration.nix
-          ./hosts/laptop/disko.nix
           inputs.home-manager.nixosModules.default
 
           {
