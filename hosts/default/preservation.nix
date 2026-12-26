@@ -34,7 +34,10 @@
 
           "random-nixos"
           "gPodder"
+
           ".local/share/easyeffects"
+
+          ".config/VSCodium"
         ];
 
         files = [
