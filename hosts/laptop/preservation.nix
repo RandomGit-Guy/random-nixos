@@ -8,10 +8,11 @@
 
     preserveAt."/persistent" = {
       directories = [
-        "/var/lib/systemd/timers"
+        "/var/lib/systemd"
         "/var/log"
         "/var/lib/bluetooth"
-        "/var/NetworkManager/system-connections"
+        "/etc/NetworkManager/system-connections"
+        "/var/lib/NetworkManager"
         "/tmp"
 
         { directory = "/var/lib/nixos"; inInitrd = true; }
@@ -38,6 +39,8 @@
           ".local/share/easyeffects"
 
           ".config/VSCodium"
+          ".config/librewolf"
+          ".config/mozilla"
         ];
 
         files = [
