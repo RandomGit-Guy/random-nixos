@@ -32,10 +32,10 @@
             ./hosts/default/configuration.nix
 
             inputs.disko.nixosModules.disko
-            #./hosts/default/disko.nix
+            ./hosts/default/disko.nix
 
             inputs.preservation.nixosModules.default
-            #./hosts/default/preservation.nix
+            ./hosts/default/preservation.nix
 
             inputs.home-manager.nixosModules.default
             {
@@ -54,10 +54,10 @@
             ./hosts/laptop/configuration.nix
 
             inputs.disko.nixosModules.disko
-            #./hosts/laptop/disko.nix
+            ./hosts/laptop/disko.nix
 
             inputs.preservation.nixosModules.default
-            #./hosts/laptop/preservation.nix
+            ./hosts/laptop/preservation.nix
 
             inputs.home-manager.nixosModules.default
             {
