@@ -5,11 +5,9 @@
     ../../modules/home-manager/common.nix
   ];
 
-  # pkgs.nix
-  pkgs.enable = true;
-
-  # cd.nix
-  cd.enable = false;
+  # home-pkgs.nix
+  home-pkgs-default.enable = true;
+  home-pkgs-laptop.enable = false;
 
   # programs/
 

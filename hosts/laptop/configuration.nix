@@ -35,8 +35,9 @@
   display-gnome.enable = false;
   display-xfce.enable = true;
 
-  # pkgs.nix
-  pkgs.enable = true;
+  # sys-pkgs.nix
+  sys-pkgs-default.enable = false;
+  sys-pkgs-laptop.enable = true;
 
   # font.nix
   font.enable = true;

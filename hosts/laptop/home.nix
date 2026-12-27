@@ -5,12 +5,10 @@
     ../../modules/home-manager/common.nix
   ];
 
-  # pkgs.nix
-  pkgs.enable = true;
+  # home-pkgs.nix
+  home-pkgs-default.enable = false;
+  home-pkgs-laptop.enable = true;
 
-  # cd.nix
-  cd.enable = true;
- 
   # programs/
 
   ## git.nix

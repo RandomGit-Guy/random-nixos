@@ -10,7 +10,7 @@
     ./keyboard.nix
     ./audio.nix
     ./display.nix
-    ./pkgs.nix
+    ./sys-pkgs.nix
     ./font.nix
     
     ./programs/common.nix

@@ -2,8 +2,7 @@
 
 {
   imports = [
-    ./pkgs.nix
-    ./cd.nix
+    ./home-pkgs.nix
     ./dotfiles.nix
     
     ./programs/common.nix
