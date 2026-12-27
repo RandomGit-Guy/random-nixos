@@ -25,5 +25,5 @@
         hostName = "laptop";
       };
     })
-  ] 
+  ];
 }

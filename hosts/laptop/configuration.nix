@@ -16,7 +16,8 @@
   boot-systemd.enable = false;
 
   # network.nix
-  network.enable = true;
+  network-default.enable = true;
+  network-laptop.enable = false;
 
   # locale.nix
   locale.enable = true;

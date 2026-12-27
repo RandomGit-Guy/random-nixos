@@ -8,15 +8,6 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    disko = {
-      url = "github:nix-community/disko";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    preservation = {
-      url = "github:nix-community/preservation";
-    };
   };
 
   outputs =
@@ -30,12 +21,6 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/default/configuration.nix
-
-            inputs.disko.nixosModules.disko
-            ./hosts/default/disko.nix
-
-            inputs.preservation.nixosModules.default
-            ./hosts/default/preservation.nix
 
             inputs.home-manager.nixosModules.default
             {
@@ -52,12 +37,6 @@
           specialArgs = { inherit inputs; };
           modules = [
             ./hosts/laptop/configuration.nix
-
-            inputs.disko.nixosModules.disko
-            ./hosts/laptop/disko.nix
-
-            inputs.preservation.nixosModules.default
-            ./hosts/laptop/preservation.nix
 
             inputs.home-manager.nixosModules.default
             {

@@ -7,6 +7,6 @@
   config = lib.mkIf config.virtualbox.enable {
     home.packages = with pkgs; [
       virtualbox
-    ]
+    ];
   };
 }
