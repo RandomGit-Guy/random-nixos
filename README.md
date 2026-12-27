@@ -3,7 +3,7 @@
 Random NixOS ist mein komplettes NixOS-Setup. Ich kombiniere alles, was ich im Alltag nutze in dieses Repository. Falls ihnen meine NixOS Konfiguration und alles weitere meines Setups interessieren, können sie sich gerne in diesem Repository umschauen.
 
 > [!IMPORTANT]
-> Ich nutze dieses Repository in erster Linie um eine Installation meines Setups auf ein anderes Gerät leichter umsetzen zu können. Daher ist auch der Großteil der Kommentare, README Datein und Commit-Nachrichten kurz gefasst und hauptsächlich in Deutsch gechrieben. Dieses Repository dient dafür, mir und ihnen (bestenfalls) zu helfen. :)
+> Ich nutze dieses Repository in erster Linie um eine Installation meines Setups auf ein anderes Gerät leichter umsetzen zu können. Daher ist auch der Großteil der Kommentare, README Datein und Commit-Nachrichten kurz gefasst und hauptsächlich in Deutsch gechrieben. Dieses Repository dient dafür, mir und ihnen (bestenfalls) zu helfen.
 
 
 ## Setup
@@ -17,16 +17,7 @@ Random NixOS ist mein komplettes NixOS-Setup. Ich kombiniere alles, was ich im A
 2. Verschieben sie nach einem erfolgreichen Reboot ihr geklontes Repository in ihr `/home` Verzeichnis.
 
 
-### Dotfiles
-
-3. Nutzen sie zur Synchronisation ihrer Dotfiles per GNU-Stow das vorgesehene Bash-Script in `~/random-nixos/dotfiles/stow.sh`
-    * Beachten sie bitte, dass zu dem jetzigen Standpunkt noch keine Automatische Entfernung der bereits existenten Dotfiles existiert.
-    * Sie müssen daher, sollte es die Ausgabe des Scripts sagen, selbst die jeweiligen Dateien oder Ordner in `~/.config` entfernen
-
-
 ### VSCodium
-
-* Ich habe zwar NeoVim installiert als auch konfiguriert, jedoch ist es sehr oft schöner eine interaktive GUI zu haben (Ich spreche aus Erfahrung).
 
 1. Um in VSCodium mit Sprachservern (LS) zu arbeiten, können sie folgende Dinge tun:
    1. Das VSCodium Plugin herunterladen.
@@ -34,7 +25,7 @@ Random NixOS ist mein komplettes NixOS-Setup. Ich kombiniere alles, was ich im A
    3. Diesen Pfad in den Einstellungen des VSCodium Plugins als Sprachserver eingeben.
 
 2. Nord Theme durch das VSCodium Plugin installieren. 
-   * Wer mein Setup haben möchte, bekommt mein Setup :)
+   * Wer mein Setup haben möchte, bekommt mein Setup.
 
 
 ### Easyeffects
@@ -53,3 +44,12 @@ Eine gute Grundlage:
 
 **Limiter:**
 ![easyeffects-limiter](./assets/readme/ee-limiter.png)
+
+
+## In Arbeit
+
+* Hier schreibe ich die Sachen rein, an denen ich momentan arbeite. Dadurch haben sie einen besseren Überblick über meine Commits.
+
+### Disko
+
+Ich plane in meiner NixOS Konfiguration Disko zu integrieren. Damit könnte man sich den Formatierungsprozess des Ziel-Datenträgers deutlich einfacher machen. Ich habe so etwas vor weniger Zeit ausprobiert, was jedoch in einer unverständlichen und fehlerhaften Konfiguration endete. Ich werde es mir weiterhin annehmen aber kein genaues Zeitfenster bestimmen.  
