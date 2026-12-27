@@ -1,7 +1,7 @@
 { config, lib, pkgs, ... }:
 
 let
-  dotfiles = "${config.home.homeDirectory}/random-dotfiles/dotfiles";
+  dotfiles = "${config.home.homeDirectory}/random-nixos/dotfiles";
   live = p: config.lib.file.mkOutOfStoreSymlink "${dotfiles}/${p}";
 in
 {
