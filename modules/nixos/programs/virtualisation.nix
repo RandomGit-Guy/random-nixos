@@ -5,8 +5,11 @@
     lib.mkEnableOption "virtualbox";
 
   config = lib.mkIf config.virtualbox.enable {
-    home.packages = with pkgs; [
-      virtualbox
-    ];
+    virtualisation = {
+      virtualbox = {
+        host.enable = true;
+        host.enableExtensionPack = true;
+      };
+    };
   };
 }

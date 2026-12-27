@@ -16,9 +16,6 @@
   ## git.nix
   git.enable = true;
 
-  ## virtualbox.nix
-  virtualbox.enable = true;
-
   home = {
     stateVersion = "26.11";
     username = "randomguy";

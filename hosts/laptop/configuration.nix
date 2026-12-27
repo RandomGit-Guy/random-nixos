@@ -45,4 +45,7 @@
 
   ## bash.nix
   bash.enable = true;
+
+  ## virtualisation.nix
+  virtualbox.enable = false;
 }
