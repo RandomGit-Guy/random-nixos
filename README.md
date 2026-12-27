@@ -24,7 +24,7 @@ Random NixOS ist mein komplettes NixOS-Setup. Ich kombiniere alles, was ich im A
    2. Mit `command -v ` den absoluten Pfad des Sprachservers herausfinden.
    3. Diesen Pfad in den Einstellungen des VSCodium Plugins als Sprachserver eingeben.
 
-2. Nord Theme durch das VSCodium Plugin installieren. 
+2. Nord Theme und Vim Plugin installieren. 
    * Wer mein Setup haben möchte, bekommt mein Setup.
 
 
