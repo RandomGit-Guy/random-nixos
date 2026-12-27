@@ -1,8 +1,5 @@
 # ~/.bashrc
 
-# If not running interactively, don't do anything
-[[ $- != *i* ]] && return
-
 # Exports
 export EDITOR=nvim
 export SUDO_EDITOR=nvim
