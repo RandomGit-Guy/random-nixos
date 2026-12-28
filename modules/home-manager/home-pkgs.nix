@@ -20,7 +20,6 @@
         fastfetch
         neovim
 
-        librewolf
         btop
         starship
         keepassxc
