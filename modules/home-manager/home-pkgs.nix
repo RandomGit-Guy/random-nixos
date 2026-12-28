@@ -18,6 +18,7 @@
         tree-sitter
         unzip
         fastfetch
+        neovim
 
         librewolf
         btop

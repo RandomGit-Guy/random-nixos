@@ -9,10 +9,6 @@
   home-pkgs-default.enable = true;
   home-pkgs-laptop.enable = false;
 
-  # programs/
-
-  ## git.nix
-  git.enable = true;
 
   home = {
     stateVersion = "26.11";

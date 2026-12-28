@@ -1,22 +1,21 @@
 { lib, config, ... }:
 
 {
-  options = {
-    misc.enable =
-      lib.mkEnableOption "miscellaneous";
-  };
+  options = {};
 
-  config = lib.mkIf config.misc.enable {
-    system.stateVersion = "26.11";
-    nixpkgs.config.allowUnfree = true;
-    nix.settings.experimental-features = [
-      "nix-command"
-      "flakes"
-    ];
+  config = lib.mkMerge [
+    {
+      system.stateVersion = "26.11";
+      nixpkgs.config.allowUnfree = true;
+      nix.settings.experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
 
-    services = {
-      printing.enable = true;
-    };
-    security.rtkit.enable = true;
-  };
+      services = {
+        printing.enable = true;
+      };
+      security.rtkit.enable = true;
+    }
+  ];
 }

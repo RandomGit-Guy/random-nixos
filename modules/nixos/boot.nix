@@ -4,6 +4,7 @@
   options = {
     boot-grub.enable = 
       lib.mkEnableOption "boot-grub";
+
     boot-systemd.enable = 
       lib.mkEnableOption "boot-systemd";
   };

@@ -1,22 +1,21 @@
 { lib, config, ... }:
 
 {
-  options = {
-    audio.enable =
-      lib.mkEnableOption "audio";
-  };
+  options = {};
 
-  config = lib.mkIf config.audio.enable {
-    services = {
-      pulseaudio.enable = false;
-      pipewire = {
-        enable = true;
-        alsa = {
+  config = lib.mkMerge [
+    {
+      services = {
+        pulseaudio.enable = false;
+        pipewire = {
           enable = true;
-          support32Bit = true;
+          alsa = {
+            enable = true;
+            support32Bit = true;
+          };
+          pulse.enable = true;
         };
-        pulse.enable = true;
       };
-    };
-  };
+    }
+  ];
 }

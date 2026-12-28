@@ -1,18 +1,17 @@
 { lib, config, ... }:
 
 {
-  options = {
-    keyboard.enable =
-      lib.mkEnableOption "keyboard";
-  };
+  options = {};
 
-  config = lib.mkIf config.keyboard.enable {
-    services = {
-      xserver.xkb = {
-        layout = "de";
-        variant = "";
+  config = lib.mkMerge [
+    {
+      services = {
+        xserver.xkb = {
+          layout = "de";
+          variant = "";
+        };
       };
-    };
-    console.keyMap = "de";
-  };
+      console.keyMap = "de";
+    }
+  ];
 }
