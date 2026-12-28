@@ -8,10 +8,15 @@
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    nix-index-database = {
+      url = "github:nix-community/nix-index-database";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
-    { self, nixpkgs, ... }@inputs:
+    { self, nixpkgs, nix-index-database, ... }@inputs:
     {
       nixosConfigurations = {
 
@@ -28,6 +33,8 @@
               home-manager.useUserPackages = true;
               home-manager.users.randomguy = import ./hosts/default/home.nix;
             }
+
+            inputs.nix-index-database.nixosModules.default
           ];
         };
 
@@ -44,6 +51,8 @@
               home-manager.useUserPackages = true;
               home-manager.users.randomguy = import ./hosts/laptop/home.nix;
             }
+
+            inputs.nix-index-database.nixosModules.default
           ];
         };
       };

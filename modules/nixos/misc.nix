@@ -16,6 +16,8 @@
         printing.enable = true;
       };
       security.rtkit.enable = true;
+
+      programs.nix-index-database.comma.enable = true;
     }
   ];
 }
