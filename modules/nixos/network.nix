@@ -2,10 +2,10 @@
 
 {
   options = {
-    network-default.enable =
+    nwhost-default.enable =
       lib.mkEnableOption "nwhost-default";
 
-    network-laptop.enable =
+    nwhost-laptop.enable =
       lib.mkEnableOption "nwhost-laptop";
   };
 
