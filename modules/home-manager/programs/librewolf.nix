@@ -1,92 +1,74 @@
 { lib, config, pkgs, inputs, ... }:
 
 {
-  options = {};
+  options = { };
 
   config = lib.mkMerge [
     {
       programs.librewolf = {
         enable = true;
+        configPath = ".librewolf";
         profiles.randomguy = {
+          isDefault = true;
+          path = "randomguy";
 
           settings = {
+            "intl.locale.requested" = "de";
+            "intl.accept_languages" = "de-DE, de, en-US, en";
+            "spellchecker.dictionary" = "de_DE";
+            "layout.spellcheckDefault" = 2;
+            "browser.language" = "de";
+
             "font.name.sans-serif.x-western" = "Lato";
             "font.name.serif.x-western" = "Lato";
             "font.name.monospace.x-western" = "FiraCode Nerd Font Mono";
             "font.size.variable.x-western" = 16;
+
+            "sidebar.revamp" = true;
+            "sidebar.verticalTabs" = true;
+
+            "extensions.autoDisableScopes" = 0;
+
+            "browser.startup.page" = 3;
+            "browser.sessionstore.resume_from_crash" = true;
           };
 
-          extensions = with inputs.firefox-addons.packages."x86_64-linux"; [
-            theme-nord-polar-night
-            video-downloadhelper
+          extensions.packages = with inputs.firefox-addons.packages."x86_64-linux"; [
             ublock-origin
-            enhancer-for-youtube 
-            darkreader
+            youtube-shorts-block
             sponsorblock
           ];
 
           bookmarks = {
             force = true;
             settings = [
-
-              # Ordner
               {
-                name = "mail";
+                name = "bookmarks-toolbar";
                 toolbar = true;
                 bookmarks = [
-
                   {
-                    name = "tuta-mail";
-                    url = "https://app.tuta.com/mail";
+                    name = "mail";
+                    bookmarks = [
+                      { name = "tuta-mail"; url = "https://app.tuta.com/mail"; }
+                      { name = "proton-mail"; url = "https://mail.proton.me"; }
+                    ];
                   }
 
                   {
-                    name = "proton-mail";
-                    url = "https://mail.proton.me";
+                    name = "ai";
+                    bookmarks = [
+                      { name = "duck.ai"; url = "https://duck.ai"; }
+                      { name = "proton-lumo"; url = "https://lumo.proton.me"; }
+
+                    ];
                   }
 
+                  { name = "nixpkgs"; url = "https://search.nixos.org/packages"; }
+                  { name = "mynixos"; url = "https://mynixos.com"; }
                 ];
               }
-
-              {
-                name = "ai";
-                toolbar = true;
-                bookmarks = [
-
-                  {
-                    name = "duck.ai";
-                    url = "https://duck.ai";
-                  }
-
-                  {
-                    name = "proton-lumo";
-                    url = "https://lumo.proton.me";
-                  }
-
-                ];
-              }
-
-              "seperator"
-
-              # Lesezeichen
-              {
-                name = "nixpkgs";
-                url = "https://search.nixos.org/packages";
-              }
-
-              {
-                name = "mynixos";
-                url = "https://mynixos.com";
-              }
-
             ];
           };
-
-          search = {
-            default = "ddg-noai";
-            privateDefault = "ddg-noai";
-          };
-
         };
       };
     }
