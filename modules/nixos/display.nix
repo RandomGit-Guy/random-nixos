@@ -1,12 +1,15 @@
-{ lib, config, pkgs, ... }:
+{
+  lib,
+  config,
+  pkgs,
+  ...
+}:
 
 {
   options = {
-    display-gnome.enable =
-      lib.mkEnableOption "display-gnome";
+    display-gnome.enable = lib.mkEnableOption "display-gnome";
 
-    display-xfce.enable =
-      lib.mkEnableOption "display-xfce";
+    display-xfce.enable = lib.mkEnableOption "display-xfce";
   };
 
   config = lib.mkMerge [
@@ -34,6 +37,6 @@
         desktopManager.xfce.enable = true;
         displayManager.lightdm.enable = true;
       };
-    }) 
+    })
   ];
 }

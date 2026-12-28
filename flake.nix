@@ -21,7 +21,12 @@
   };
 
   outputs =
-    { self, nixpkgs, nix-index-database, ... }@inputs:
+    {
+      self,
+      nixpkgs,
+      nix-index-database,
+      ...
+    }@inputs:
     {
       nixosConfigurations = {
 

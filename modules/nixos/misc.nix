@@ -1,7 +1,12 @@
-{ lib, config, ... }:
+{
+  lib,
+  config,
+  inputs,
+  ...
+}:
 
 {
-  options = {};
+  options = { };
 
   config = lib.mkMerge [
     {
@@ -11,6 +16,8 @@
         "nix-command"
         "flakes"
       ];
+
+      nix.nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
 
       services = {
         printing.enable = true;

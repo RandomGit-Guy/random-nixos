@@ -1,12 +1,15 @@
-{ config, lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 {
   options = {
-    home-pkgs-default.enable =
-      lib.mkEnableOption "home-pkgs-default";
+    home-pkgs-default.enable = lib.mkEnableOption "home-pkgs-default";
 
-    home-pkgs-laptop.enable =
-      lib.mkEnableOption "home-pkgs-laptop";
+    home-pkgs-laptop.enable = lib.mkEnableOption "home-pkgs-laptop";
   };
 
   config = lib.mkMerge [

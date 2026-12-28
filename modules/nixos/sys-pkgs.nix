@@ -1,12 +1,15 @@
-{ lib, config, pkgs, ... }:
+{
+  lib,
+  config,
+  pkgs,
+  ...
+}:
 
 {
   options = {
-    sys-pkgs-default.enable =
-      lib.mkEnableOption "sys-pkgs-default";
-    
-    sys-pkgs-laptop.enable =
-      lib.mkEnableOption "sys-pkgs-laptop";
+    sys-pkgs-default.enable = lib.mkEnableOption "sys-pkgs-default";
+
+    sys-pkgs-laptop.enable = lib.mkEnableOption "sys-pkgs-laptop";
   };
 
   config = lib.mkMerge [
@@ -15,17 +18,17 @@
         nodejs
         clang
         clang-tools
-        nil
+        nixd
         nixfmt
       ];
     }
 
     (lib.mkIf config.sys-pkgs-default.enable {
-      environment.systemPackages = with pkgs; [];
+      environment.systemPackages = with pkgs; [ ];
     })
 
     (lib.mkIf config.sys-pkgs-laptop.enable {
-      environment.systemPackages = with pkgs; [];
+      environment.systemPackages = with pkgs; [ ];
     })
   ];
 }

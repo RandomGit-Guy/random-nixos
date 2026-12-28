@@ -2,11 +2,9 @@
 
 {
   options = {
-    nwhost-default.enable =
-      lib.mkEnableOption "nwhost-default";
+    nwhost-default.enable = lib.mkEnableOption "nwhost-default";
 
-    nwhost-laptop.enable =
-      lib.mkEnableOption "nwhost-laptop";
+    nwhost-laptop.enable = lib.mkEnableOption "nwhost-laptop";
   };
 
   config = lib.mkMerge [

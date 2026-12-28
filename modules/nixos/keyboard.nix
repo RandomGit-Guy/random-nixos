@@ -1,7 +1,7 @@
 { lib, config, ... }:
 
 {
-  options = {};
+  options = { };
 
   config = lib.mkMerge [
     {

@@ -23,7 +23,6 @@
   sys-pkgs-default.enable = false;
   sys-pkgs-laptop.enable = true;
 
-
   # programs/
 
   ## virtualisation.nix

@@ -9,7 +9,6 @@
   home-pkgs-default.enable = false;
   home-pkgs-laptop.enable = true;
 
-
   home = {
     stateVersion = "26.11";
     username = "randomguy";

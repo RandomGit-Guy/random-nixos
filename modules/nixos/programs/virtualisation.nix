@@ -6,7 +6,7 @@
   };
 
   config = lib.mkMerge [
-    {}
+    { }
 
     (lib.mkIf config.virtualbox.enable {
       virtualisation = {

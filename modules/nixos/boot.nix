@@ -1,12 +1,15 @@
-{ lib, config, pkgs, ... }:
+{
+  lib,
+  config,
+  pkgs,
+  ...
+}:
 
 {
   options = {
-    boot-grub.enable = 
-      lib.mkEnableOption "boot-grub";
+    boot-grub.enable = lib.mkEnableOption "boot-grub";
 
-    boot-systemd.enable = 
-      lib.mkEnableOption "boot-systemd";
+    boot-systemd.enable = lib.mkEnableOption "boot-systemd";
   };
 
   config = lib.mkMerge [
@@ -21,9 +24,8 @@
       boot.loader.grub.device = "/dev/sda"; # besser: /dev/disk/by-id/...
     })
 
-   (lib.mkIf config.boot-systemd.enable {
+    (lib.mkIf config.boot-systemd.enable {
       boot.loader.efi.canTouchEfiVariables = true;
     })
   ];
 }
-

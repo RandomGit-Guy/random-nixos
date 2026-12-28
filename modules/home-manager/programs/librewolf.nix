@@ -1,4 +1,10 @@
-{ lib, config, pkgs, inputs, ... }:
+{
+  lib,
+  config,
+  pkgs,
+  inputs,
+  ...
+}:
 
 {
   options = { };
@@ -49,22 +55,40 @@
                   {
                     name = "mail";
                     bookmarks = [
-                      { name = "tuta-mail"; url = "https://app.tuta.com/mail"; }
-                      { name = "proton-mail"; url = "https://mail.proton.me"; }
+                      {
+                        name = "tuta-mail";
+                        url = "https://app.tuta.com/mail";
+                      }
+                      {
+                        name = "proton-mail";
+                        url = "https://mail.proton.me";
+                      }
                     ];
                   }
 
                   {
                     name = "ai";
                     bookmarks = [
-                      { name = "duck.ai"; url = "https://duck.ai"; }
-                      { name = "proton-lumo"; url = "https://lumo.proton.me"; }
+                      {
+                        name = "duck.ai";
+                        url = "https://duck.ai";
+                      }
+                      {
+                        name = "proton-lumo";
+                        url = "https://lumo.proton.me";
+                      }
 
                     ];
                   }
 
-                  { name = "nixpkgs"; url = "https://search.nixos.org/packages"; }
-                  { name = "mynixos"; url = "https://mynixos.com"; }
+                  {
+                    name = "nixpkgs";
+                    url = "https://search.nixos.org/packages";
+                  }
+                  {
+                    name = "mynixos";
+                    url = "https://mynixos.com";
+                  }
                 ];
               }
             ];

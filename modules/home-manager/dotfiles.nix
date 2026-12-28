@@ -5,12 +5,12 @@ let
   live = p: config.lib.file.mkOutOfStoreSymlink "${dotfiles}/${p}";
 in
 {
-  options = {};
+  options = { };
 
   config = lib.mkMerge [
     {
       xdg.enable = true;
-      
+
       # ~
       home.file.".bashrc".source = live "bash/.bashrc";
 

@@ -12,7 +12,7 @@
     ./display.nix
     ./sys-pkgs.nix
     ./font.nix
-    
+
     ./programs/common.nix
   ];
 }
