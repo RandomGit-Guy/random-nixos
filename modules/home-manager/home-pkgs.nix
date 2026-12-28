@@ -28,7 +28,6 @@
         keepassxc
         gpodder
         localsend
-        vscodium
         easytag
       ];
     }

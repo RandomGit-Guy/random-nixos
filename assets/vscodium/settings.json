@@ -1,0 +1,47 @@
+{
+  // General
+  "editor.tabSize": 2,
+  "editor.fontSize": 16,
+  "editor.fontFamily": "FiraCode Nerd Font",
+  "workbench.colorTheme": "Nord",
+  "git.confirmSync": false,
+  // LSP
+  "nix.serverPath": "/run/current-system/sw/bin/nixd",
+  "nix.formatterPath": "nixfmt",
+  "nix.enableLanguageServer": true,
+  "nixpkgs": {
+    "expr": "import <nixpkgs> { }"
+  },
+  "formatting": {
+    "command": [
+      "/run/current-system/sw/bin/nixfmt"
+    ]
+  },
+  "options": {
+    "nixos": {
+      "expr": "(builtins.getFlake \"/home/randomguy/random-nixos\").nixosConfigurations.default.options"
+    },
+    "home_manager": {
+      "expr": "(builtins.getFlake \"/home/randomguy/random-nixos\").nixosConfigurations.default.options"
+    }
+  },
+  // VSCodeVim
+  "vim.leader": "<space>",
+  "vim.hlsearch": "true",
+  "vim.incsearch": "true",
+  "vim.normalModeKeyBindingsNonRecursive": [
+    // Telescope
+    { "before": ["<leader>", "f", "f"], "commands": ["workbench.action.quickOpen"] },
+    { "before": ["<leader>", "f", "g"], "commands": ["workbench.action.findInFiles"] },
+    { "before": ["<leader>", "f", "r"], "commands": ["workbench.action.openRecent"] },
+    // Buffer
+    { "before": ["<leader>", "b", "n"], "commands": ["workbench.action.nextEditor"] },
+    { "before": ["<leader>", "b", "p"], "commands": ["workbench.action.previousEditor"] },
+    { "before": ["<leader>", "b", "c"], "commands": ["workbench.action.closeActiveEditor"] },
+    { "before": ["<leader>", "b", "c", "a" ], "commands": ["workbench.action.closeAllEditors"] },
+    { "before": ["<leader>", "b", "c", "o" ], "commands": ["workbench.action.closeEditorsInGroup"] },
+    { "before": ["<leader>", "b", "c", "u" ], "commands": ["workbench.action.closeUnmodifiedEditors"] },
+    // Sonstiges
+    { "before": ["<leader>", "t", "o"], "commands": ["workbench.action.createTerminalEditor"] }
+  ]
+}
