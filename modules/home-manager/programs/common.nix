@@ -3,6 +3,6 @@
 {
   imports = [
     ./git.nix
-    ./firefox.nix
+    ./librewolf.nix
   ];
 }
