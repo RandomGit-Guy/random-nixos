@@ -20,8 +20,10 @@
         exfatprogs
         tree-sitter
         unzip
+        ripgrep
         fastfetch
         neovim
+        lazygit
 
         btop
         starship
