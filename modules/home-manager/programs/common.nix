@@ -7,5 +7,6 @@
     ./vscodium.nix
     ./easyeffects.nix
     ./lazygit.nix
+    ./btop.nix
   ];
 }
