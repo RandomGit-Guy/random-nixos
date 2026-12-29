@@ -82,13 +82,27 @@
                   }
 
                   {
-                    name = "nixpkgs";
-                    url = "https://search.nixos.org/packages";
+                    name = "nix";
+                    bookmarks = [
+                      {
+                        name = "nixpkgs";
+                        url = "https://search.nixos.org/packages";
+                      }
+                      {
+                        name = "mynixos";
+                        url = "https://mynixos.com";
+                      }
+                      {
+                        name = "vimjoyer";
+                        url = "https://vimjoyer.com";
+                      }
+                      {
+                        name = "noogle";
+                        url = "https://noogle.dev";
+                      }
+                    ];
                   }
-                  {
-                    name = "mynixos";
-                    url = "https://mynixos.com";
-                  }
+
                   {
                     name = "everyeq";
                     url = "https://www.autoeq.app/";
