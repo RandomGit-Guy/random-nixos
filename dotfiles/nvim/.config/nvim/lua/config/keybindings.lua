@@ -25,7 +25,7 @@ vim.keymap.set("n", "<leader>b9", function() vim.cmd("BufferLineGoToBuffer 9") e
 
 -- Formatting
 --- Nixfmt
-vim.keymap.set("n", "<leader>f", function()
+vim.keymap.set("n", "<leader>fn", function()
   vim.lsp.buf.format({
     async = false,
     filter = function(client)
