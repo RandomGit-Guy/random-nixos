@@ -89,6 +89,10 @@
                     name = "mynixos";
                     url = "https://mynixos.com";
                   }
+                  {
+                    name = "everyeq";
+                    url = "https://www.autoeq.app/";
+                  }
                 ];
               }
             ];
