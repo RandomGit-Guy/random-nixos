@@ -38,7 +38,6 @@
         discord
         mgba
         gnome-extension-manager
-        easyeffects
       ];
     })
 
