@@ -37,10 +37,10 @@
     // Buffer
     { "before": ["<leader>", "b", "n"], "commands": ["workbench.action.nextEditor"] },
     { "before": ["<leader>", "b", "p"], "commands": ["workbench.action.previousEditor"] },
-    { "before": ["<leader>", "b", "c"], "commands": ["workbench.action.closeActiveEditor"] },
-    { "before": ["<leader>", "b", "c", "a" ], "commands": ["workbench.action.closeAllEditors"] },
-    { "before": ["<leader>", "b", "c", "o" ], "commands": ["workbench.action.closeEditorsInGroup"] },
-    { "before": ["<leader>", "b", "c", "u" ], "commands": ["workbench.action.closeUnmodifiedEditors"] },
+    { "before": ["<leader>", "b", "d"], "commands": ["workbench.action.closeActiveEditor"] },
+    { "before": ["<leader>", "b", "d", "a" ], "commands": ["workbench.action.closeAllEditors"] },
+    { "before": ["<leader>", "b", "d", "o" ], "commands": ["workbench.action.closeEditorsInGroup"] },
+    { "before": ["<leader>", "b", "d", "u" ], "commands": ["workbench.action.closeUnmodifiedEditors"] },
     // Sonstiges
     { "before": ["<leader>", "t", "o"], "commands": ["workbench.action.createTerminalEditor"] }
   ]
