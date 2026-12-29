@@ -1,8 +1,10 @@
 {
   // General
   "editor.tabSize": 2,
-  "editor.fontSize": 16,
+  "editor.fontSize": 14,
   "editor.fontFamily": "FiraCode Nerd Font",
+  "window.zoomLevel": 0.65,
+  "terminal.integrated.fontSize": 14,
   "workbench.colorTheme": "Nord",
   "git.confirmSync": false,
   // LSP
