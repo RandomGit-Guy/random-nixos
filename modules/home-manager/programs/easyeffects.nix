@@ -10,7 +10,7 @@
 
   config = lib.mkMerge [
     {
-      programs.easyeffects = {
+      services.easyeffects = {
         enable = true;
         preset = {
           input = "input";
