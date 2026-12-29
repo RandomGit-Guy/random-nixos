@@ -20,6 +20,7 @@
         clang-tools
         nixd
         nixfmt
+        lua-language-server
       ];
     }
 
