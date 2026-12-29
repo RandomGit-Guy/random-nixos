@@ -23,3 +23,14 @@ vim.keymap.set("n", "<leader>b7", function() vim.cmd("BufferLineGoToBuffer 7") e
 vim.keymap.set("n", "<leader>b8", function() vim.cmd("BufferLineGoToBuffer 8") end, { desc = "Buffer 8" })
 vim.keymap.set("n", "<leader>b9", function() vim.cmd("BufferLineGoToBuffer 9") end, { desc = "Buffer 9" })
 
+-- Formatting
+--- Nixfmt
+vim.keymap.set("n", "<leader>f", function()
+  vim.lsp.buf.format({
+    async = false,
+    filter = function(client)
+      return client.name == "nixd"
+    end,
+  })
+end, { desc = "Format Buffer with Nixfmt" })
+

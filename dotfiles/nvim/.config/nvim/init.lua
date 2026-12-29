@@ -1,5 +1,5 @@
 require("config.options")
 require("config.keybindings")
 require("config.autocmds")
-require("config.lsp")
+require("config.options-lsp")
 require("config.lazy")
