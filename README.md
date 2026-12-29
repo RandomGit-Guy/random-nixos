@@ -17,17 +17,6 @@ Random NixOS ist mein komplettes NixOS-Setup. Ich kombiniere alles, was ich im A
 2. Verschieben sie nach einem erfolgreichen Reboot ihr geklontes Repository in ihr `/home` Verzeichnis.
 
 
-### VSCodium
-
-1. Um in VSCodium mit Sprachservern (LS) zu arbeiten, können sie folgende Dinge tun:
-   1. Das VSCodium Plugin herunterladen.
-   2. Mit `command -v ` den absoluten Pfad des Sprachservers herausfinden.
-   3. Diesen Pfad in den Einstellungen des VSCodium Plugins als Sprachserver eingeben.
-
-2. Nord Theme und Vim Plugin installieren. 
-   * Wer mein Setup haben möchte, bekommt mein Setup.
-
-
 ### Easyeffects
 
 Eine gute Grundlage:
@@ -52,4 +41,6 @@ Eine gute Grundlage:
 
 ### Disko
 
-Ich plane in meiner NixOS Konfiguration Disko zu integrieren. Damit könnte man sich den Formatierungsprozess des Ziel-Datenträgers deutlich einfacher machen. Ich habe so etwas vor weniger Zeit ausprobiert, was jedoch in einer unverständlichen und fehlerhaften Konfiguration endete. Ich werde es mir weiterhin annehmen aber kein genaues Zeitfenster bestimmen.  
+Ich plane in meiner NixOS Konfiguration Disko zu integrieren. Damit könnte man sich den Formatierungsprozess des Ziel-Datenträgers deutlich einfacher machen. Ich habe so etwas vor weniger Zeit ausprobiert, was jedoch in einer unverständlichen und fehlerhaften Konfiguration endete. Ich werde es mir weiterhin annehmen aber kein genaues Zeitfenster bestimmen.
+
+Ich arbeite gerade daran meine meist genutzten Applikationen mit Home-Manager zu deklarieren. Das heißt, dass sie nach einer Installation dieses Systems nicht mehr die Einstellungen in diesen Applikationen auf den neuesten Stand bringen müssen, da diese Einstellungen schon in meiner Konfiguration deklariert sind.
