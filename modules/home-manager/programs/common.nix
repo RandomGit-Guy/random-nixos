@@ -6,5 +6,6 @@
     ./librewolf.nix
     ./vscodium.nix
     ./easyeffects.nix
+    ./lazygit.nix
   ];
 }

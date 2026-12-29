@@ -23,7 +23,6 @@
         ripgrep
         fastfetch
         neovim
-        lazygit
 
         btop
         starship
