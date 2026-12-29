@@ -9,6 +9,9 @@
   home-pkgs-default.enable = false;
   home-pkgs-laptop.enable = true;
 
+  # easyeffects.nix
+  easyeffects.enable = false;
+
   home = {
     stateVersion = "26.11";
     username = "randomguy";

@@ -6,10 +6,14 @@
 }:
 
 {
-  options = { };
+  options = {
+    easyeffects.enable = lib.mkEnableOption "easyeffects";
+  };
 
   config = lib.mkMerge [
-    {
+    { }
+
+    (lib.mkIf config.easyeffects.enable {
       services.easyeffects = {
         enable = true;
         preset = {
@@ -22,6 +26,6 @@
           output = builtins.fromJSON (builtins.readFile ../../../assets/easyeffects/razer-blackshark-v2.json);
         };
       };
-    }
+    })
   ];
 }
