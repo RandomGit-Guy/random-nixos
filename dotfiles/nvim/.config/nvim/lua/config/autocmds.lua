@@ -17,5 +17,7 @@ vim.api.nvim_create_autocmd("ColorScheme", {
     vim.api.nvim_set_hl(0, "TelescopePromptBorder",  { fg = border_active })
     vim.api.nvim_set_hl(0, "TelescopeResultsBorder", { fg = border_normal })
     vim.api.nvim_set_hl(0, "TelescopePreviewBorder", { fg = border_normal })
+
+    vim.api.nvim_set_hl(0, "LazyGitBorder", { fg = border_normal })
   end
 })
