@@ -19,5 +19,8 @@ vim.api.nvim_create_autocmd("ColorScheme", {
     vim.api.nvim_set_hl(0, "TelescopePreviewBorder", { fg = border_normal })
 
     vim.api.nvim_set_hl(0, "LazyGitBorder", { fg = border_normal })
+
+    vim.api.nvim_set_hl(0, "MiniIndentscopeSymbol", { fg = "#4c566a" })
+    vim.api.nvim_set_hl(0, "MiniIndentscopeSymbolOff", { fg = "#4c566a" })
   end
 })

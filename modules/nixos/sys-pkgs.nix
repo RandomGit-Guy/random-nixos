@@ -21,6 +21,7 @@
         nixd
         nixfmt
         lua-language-server
+        stylua
       ];
     }
 

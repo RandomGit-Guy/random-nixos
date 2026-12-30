@@ -9,7 +9,6 @@ return {
       require("nvim-treesitter").install({
         "lua",
         "c",
-        "qmljs"
       })
 
       vim.api.nvim_create_autocmd("FileType", {
