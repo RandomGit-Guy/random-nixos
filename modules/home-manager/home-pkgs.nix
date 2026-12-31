@@ -30,6 +30,8 @@
         gpodder
         localsend
         easytag
+        gimp
+        inkscape
       ];
     }
 
